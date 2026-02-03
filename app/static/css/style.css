@@ -1,0 +1,14 @@
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.table-container {
+    max-height: 400px;
+    overflow-y: auto;
+}
+.card {
+    border-radius: 12px;
+}
+.badge-pos { background-color: #d1e7dd; color: #0f5132; }
+.badge-neg { background-color: #f8d7da; color: #842029; }
+.badge-neu { background-color: #e2e3e5; color: #41464b; }

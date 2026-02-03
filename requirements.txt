@@ -1,0 +1,5 @@
+flask
+google-play-scraper
+pandas
+textblob
+nltk
